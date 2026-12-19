@@ -1,0 +1,5 @@
+{"type": "assistant", "isSidechain": false, "message": {"id": "b1", "model": "claude-haiku-5-5", "usage": {"input_tokens": 2, "cache_creation_input_tokens": 15000, "cache_read_input_tokens": 0, "output_tokens": 300}}}
+{"type": "assistant", "isSidechain": false, "message": {"id": "b2", "model": "claude-haiku-5-5", "usage": {"input_tokens": 2, "cache_creation_input_tokens": 800, "cache_read_input_tokens": 15000, "output_tokens": 250}}}
+{"type": "assistant", "isSidechain": false, "message": {"id": "b3", "model": "claude-haiku-5-5", "usage": {"input_tokens": 2, "cache_creation_input_tokens": 900, "cache_read_input_tokens": 16000, "output_tokens": 600}}}
+{"type": "assistant", "isSidechain": false, "message": {"id": "b4", "model": "claude-haiku-5-5", "usage": {"input_tokens": 2, "cache_creation_input_tokens": 900, "cache_read_input_tokens": 17000, "output_tokens": 500}}}
+{"type": "assistant", "isSidechain": false, "message": {"id": "b5", "model": "claude-haiku-5-5", "usage": {"input_tokens": 2, "cache_creation_input_tokens": 900, "cache_read_input_tokens": 18000, "output_tokens": 500}}}
